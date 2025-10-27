@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+<meta charset='UTF-8'/>
+<meta name='viewport' content='width=device-width, initial-scale=1'/>
+<title>SoulSpace — Yoga • Mindfulness • Spiritual Tech</title>
+<meta name='description' content='SoulSpace blends yoga, mindfulness, and spirituality with AI personalization and immersive tech.'/>
+<style>
+:root{--bg:#070910;--bg2:#0b1020;--fg:#e7f6ff;--muted:#a9bed1;--primary:#27e8d1;--accent:#b49cff;--gold:#f3cc5c;--border:rgba(255,255,255,.08);--radius:16px;}
+*{box-sizing:border-box}body{margin:0;color:var(--fg);background:
+radial-gradient(1200px 600px at 80% -10%, rgba(39,232,209,.08), transparent 60%),
+radial-gradient(800px 400px at 0% 100%, rgba(180,156,255,.12), transparent 60%),
+linear-gradient(180deg,#070910,#0b1020);
+font-family:system-ui,-apple-system,Segoe UI,Roboto,Inter,Arial,sans-serif;line-height:1.5;}
+a{color:var(--primary);text-decoration:none}
+header.nav{position:sticky;top:0;z-index:50;backdrop-filter:blur(10px);background:linear-gradient(180deg,rgba(7,9,16,.85),rgba(7,9,16,.35));border-bottom:1px solid var(--border)}
+.container{max-width:1200px;margin:0 auto;padding:0 20px}.nav-inner{display:flex;align-items:center;justify-content:space-between;padding:14px 0}
+.brand{display:flex;align-items:center;gap:12px;font-weight:700}.brand .logo{width:30px;height:30px;display:grid;place-items:center;border-radius:50%;
+background:radial-gradient(circle at 30% 30%, var(--primary), transparent 60%),radial-gradient(circle at 70% 70%, var(--accent), transparent 55%),linear-gradient(135deg, rgba(39,232,209,.25), rgba(180,156,255,.25));
+box-shadow:0 0 30px rgba(39,232,209,.4), inset 0 0 20px rgba(180,156,255,.2);}
+.nav-links{display:flex;gap:22px;font-size:.95rem}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:12px 18px;border-radius:999px;border:1px solid var(--border);background:linear-gradient(180deg, rgba(15,22,48,.6), rgba(15,22,48,.2));color:var(--fg);cursor:pointer}
+.btn.primary{border-color:transparent;background:linear-gradient(180deg,#1ae3cb,#0fb6a3);color:#061014;font-weight:700}
+.hero{padding:84px 0 56px}.grid{display:grid;gap:28px}.hero-grid{grid-template-columns:1.1fr .9fr;align-items:center}
+@media (max-width:900px){.hero-grid{grid-template-columns:1fr}}
+.headline{font-size:clamp(28px,4.4vw,56px);line-height:1.08;font-weight:800;margin:0 0 12px}
+.sub{color:var(--muted);font-size:clamp(15px,1.2vw,18px)}.kpis{display:flex;gap:22px;flex-wrap:wrap;margin:18px 0 0}
+.kpi{padding:12px 18px;border:1px solid var(--border);border-radius:999px;background:rgba(255,255,255,.05);color:var(--muted)}
+.card{background:linear-gradient(180deg,rgba(12,18,38,.75),rgba(12,18,38,.45));border:1px solid var(--border);border-radius:16px}
+.phone{aspect-ratio:9/19;border-radius:26px;border:1px solid var(--border);background:linear-gradient(180deg,#0a0f1f,#0b0f1c);padding:18px}
+.screen{height:100%;border-radius:20px;border:1px solid var(--border);background:linear-gradient(180deg,#0b1124,#0a101e);padding:20px;display:flex;flex-direction:column;gap:12px}
+.pill{align-self:flex-start;padding:6px 12px;border-radius:999px;background:rgba(39,232,209,.12);color:var(--primary);font-weight:600;border:1px solid rgba(39,232,209,.25);font-size:.9rem}
+.title{font-weight:800;font-size:1.2rem}.row{display:flex;gap:12px}.mini{flex:1;padding:14px;border:1px solid var(--border);border-radius:12px;background:rgba(255,255,255,.03)}
+section{padding:72px 0}.section-title{font-size:clamp(22px,3vw,34px);margin:0 0 8px}.section-sub{color:var(--muted);margin:0 0 24px;max-width:900px}
+.features{grid-template-columns:repeat(3,1fr)}@media (max-width:900px){.features{grid-template-columns:1fr}}.feature{padding:20px}.feature h3{margin:0 0 6px}
+.chips{display:flex;gap:10px;flex-wrap:wrap;margin-top:8px}.chip{padding:8px 12px;border:1px solid var(--border);border-radius:999px;background:rgba(255,255,255,.03);color:var(--muted);font-size:.9rem}
+.section-alt{background:linear-gradient(180deg,rgba(16,24,50,.5),rgba(16,24,50,.2));border-top:1px solid var(--border);border-bottom:1px solid var(--border)}
+.grid-2{grid-template-columns:1fr 1fr}@media (max-width:900px){.grid-2{grid-template-columns:1fr}}
+.list{margin:0;padding-left:18px}.list li{margin:6px 0}
+.badge{display:inline-flex;gap:10px;align-items:center;padding:10px 12px;border-radius:12px;background:rgba(255,255,255,.03);border:1px solid var(--border)}
+footer{border-top:1px solid var(--border);color:#9fb2c3;padding:28px 0 60px}
+</style>
+</head>
+<body>
+<header class='nav'>
+  <div class='container nav-inner'>
+    <div class='brand'><div class='logo'></div><div>SoulSpace</div></div>
+    <nav class='nav-links'>
+      <a href='#features'>Features</a>
+      <a href='#archetypes'>Archetypes</a>
+      <a href='#corporate'>Corporate</a>
+      <a href='#contact'>Contact</a>
+    </nav>
+    <a class='btn primary' href='#contact'>Get Early Access</a>
+  </div>
+</header>
+
+<main>
+  <section class='hero'>
+    <div class='container grid hero-grid'>
+      <div>
+        <h1 class='headline'>Ancient Wisdom. <span style='color:#27e8d1'>Modern Tech.</span> Real Transformation.</h1>
+        <p class='sub'>SoulSpace is your personal spiritual wellbeing companion — blending yoga, mindfulness, and energy work with AI‑guided archetype journeys and immersive experiences.</p>
+        <div class='kpis'>
+          <div class='kpi'>AI‑personalized pathways</div>
+          <div class='kpi'>Yoga • Breath • Meditation</div>
+          <div class='kpi'>Community & Marketplace</div>
+        </div>
+        <div style='margin-top:22px; display:flex; gap:12px; flex-wrap:wrap'>
+          <a class='btn primary' href='#contact'>Join the Beta</a>
+          <a class='btn' href='#features'>See How It Works</a>
+        </div>
+      </div>
+      <div class='card phone'>
+        <div class='screen'>
+          <div class='pill'>Welcome</div>
+          <div class='title'>Choose Your Archetype</div>
+          <div class='row'>
+            <div class='mini'><strong>Healer</strong><br><small>Calm & Renewal</small></div>
+            <div class='mini'><strong>Explorer</strong><br><small>Growth & Curiosity</small></div>
+            <div class='mini'><strong>Leader</strong><br><small>Clarity & Strength</small></div>
+          </div>
+          <div class='row'>
+            <div class='mini' style='flex:1.6'><strong>Today’s Practice</strong><br><small>20‑min flow + 6‑min breath</small></div>
+            <div class='mini'><strong>Streak</strong><br><small>12 days</small></div>
+          </div>
+          <div class='row'>
+            <div class='mini'><strong>Community</strong><br><small>Healer’s Circle • 18:00</small></div>
+            <div class='mini'><strong>Marketplace</strong><br><small>Vienna Energy Workshop</small></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id='features'>
+    <div class='container'>
+      <h2 class='section-title'>What the App Does</h2>
+      <p class='section-sub'>Personalized spiritual journeys guided by AI. Daily yoga, breathwork, meditations, and energy rituals — with progress tracking, global community, and a curated marketplace.</p>
+      <div class='grid features'>
+        <div class='card feature'>
+          <h3>AI Personalization</h3>
+          <p>5‑minute onboarding quiz maps you to an archetype and builds your evolving plan.</p>
+          <div class='chips'><div class='chip'>Adaptive plans</div><div class='chip'>Reminders</div><div class='chip'>Insights</div></div>
+        </div>
+        <div class='card feature'>
+          <h3>Daily Practices</h3>
+          <p>Short, powerful flows for busy lives: movement, breath, meditation, and micro‑rituals.</p>
+          <div class='chips'><div class='chip'>5–30 min</div><div class='chip'>Offline mode</div><div class='chip'>Audio first</div></div>
+        </div>
+        <div class='card feature'>
+          <h3>Progress & Community</h3>
+          <p>Track your journey from Seeker → Practitioner → Master and join live circles.</p>
+          <div class='chips'><div class='chip'>Milestones</div><div class='chip'>Live rooms</div><div class='chip'>Moderated groups</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id='archetypes' class='section-alt'>
+    <div class='container grid grid-2'>
+      <div>
+        <h2 class='section-title'>Archetype Journeys</h2>
+        <p class='section-sub'>Choose (or be guided to) the path that matches your energy today — and evolve as you grow.</p>
+        <ul class='list'>
+          <li><strong>Healer</strong> — Inner balance, grounding, emotional restoration.</li>
+          <li><strong>Explorer</strong> — Growth, curiosity, courageous expansion.</li>
+          <li><strong>Leader</strong> — Clarity, resilience, conscious decision‑making.</li>
+        </ul>
+        <div class='chips'><div class='chip'>4–6 week paths</div><div class='chip'>Switch anytime</div><div class='chip'>Badges & levels</div></div>
+      </div>
+      <div class='card' style='padding:20px'>
+        <h3 style='margin-top:0'>How it works in‑app</h3>
+        <ol class='list'>
+          <li>Onboarding quiz → AI recommends an archetype.</li>
+          <li>Daily practices tailored to your path.</li>
+          <li>Weekly deepening + reflection prompts.</li>
+          <li>Milestones unlock advanced practices & community circles.</li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <section id='corporate'>
+    <div class='container'>
+      <h2 class='section-title'>Corporate Wellness (English‑Friendly)</h2>
+      <p class='section-sub'>Designed for international teams: UN, embassies, banks, consultancies. Resilience, focus, and balance for high‑performance cultures.</p>
+      <div class='grid features'>
+        <div class='card feature'><h3>Flexible Formats</h3><p>Lunch resets, after‑work sessions, or themed workshops online/on‑site.</p></div>
+        <div class='card feature'><h3>Measurable Outcomes</h3><p>Participation, satisfaction, and wellbeing pulse metrics for HR teams.</p></div>
+        <div class='card feature'><h3>Premium Add‑Ons</h3><p>Private executive coaching, breathwork intensives, and offsite retreats.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class='cta'>
+    <div class='container card' style='padding:28px; text-align:center'>
+      <h3 style='margin:0 0 8px; font-size:clamp(22px,3.2vw,40px)'>Join the Beta • Be a Founding Member</h3>
+      <p class='section-sub' style='margin:auto; max-width:720px'>Be first to experience SoulSpace. Get early access, community invites, and founder‑only perks.</p>
+      <div style='display:flex; gap:12px; justify-content:center; flex-wrap:wrap'>
+        <a class='btn primary' href='#contact'>Request Access</a>
+        <a class='btn' href='#contact'>Partner with Us</a>
+      </div>
+    </div>
+  </section>
+
+  <section id='contact' class='section-alt'>
+    <div class='container grid grid-2'>
+      <div>
+        <h2 class='section-title'>Contact</h2>
+        <p class='section-sub'>For partnerships, media, or investment invitations.</p>
+        <div class='badge'><span style='color:#f3cc5c'>Founder</span> • Alina Oleinicenco</div>
+        <p class='section-sub' style='margin-top:12px'>Email: <a href='mailto:alinaxu2002@gmail.com'>alinaxu2002@gmail.com</a> • Phone: <a href='tel:+436767956035'>+43 676 795 6035</a></p>
+        <div class='chips'><div class='chip'>Vienna, AT</div><div class='chip'>Global • Remote</div></div>
+      </div>
+      <form class='card' style='padding:20px' onsubmit='event.preventDefault();subscribe();'>
+        <h3 style='margin-top:0'>Request Early Access</h3>
+        <label>Name</label>
+        <input id='name' required placeholder='Your name' style='width:100%; margin:6px 0 12px; padding:12px; border-radius:10px; border:1px solid var(--border); background:rgba(255,255,255,.03); color:#e7f6ff'>
+        <label>Email</label>
+        <input id='email' type='email' required placeholder='name@email.com' style='width:100%; margin:6px 0 12px; padding:12px; border-radius:10px; border:1px solid var(--border); background:rgba(255,255,255,.03); color:#e7f6ff'>
+        <button class='btn primary' type='submit'>Get Invite</button>
+        <p id='msg' style='color:#a9bed1; margin-top:10px'></p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class='container' style='display:flex; justify-content:space-between; gap:20px; flex-wrap:wrap'>
+    <div>© <span id='year'></span> SoulSpace. All rights reserved.</div>
+    <div>Built with love • Yoga • Breath • Code</div>
+  </div>
+</footer>
+
+<script>
+document.getElementById('year').textContent = new Date().getFullYear();
+function subscribe(){
+  const name=document.getElementById('name').value.trim();
+  const email=document.getElementById('email').value.trim();
+  const msg=document.getElementById('msg');
+  if(!name||!email){msg.textContent='Please fill in your name and email.';return;}
+  msg.textContent='Thank you, '+name+'! You are on the early access list ✨';
+}
+</script>
+</body></html>
